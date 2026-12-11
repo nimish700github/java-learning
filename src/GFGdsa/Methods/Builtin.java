@@ -1,4 +1,4 @@
-package GFGdsa.Methods.BuiltIn;
+package GFGdsa.Methods;
 
 public class Builtin {
     public static void main(String[] args) {

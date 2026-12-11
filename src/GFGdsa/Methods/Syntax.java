@@ -1,4 +1,4 @@
-package GFGdsa.Methods.BuiltIn;
+package GFGdsa.Methods;
 
 public class Syntax {
     public static void nimish(){

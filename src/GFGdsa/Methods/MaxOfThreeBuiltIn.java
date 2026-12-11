@@ -1,4 +1,4 @@
-package GFGdsa.Methods.BuiltIn;
+package GFGdsa.Methods;
 
 import java.util.Scanner;
 
