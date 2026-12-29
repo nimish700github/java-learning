@@ -67,7 +67,7 @@ class PassengerPlane2 extends AeroPlane2
 }
 class Airport
 {
-    public void Permit(AeroPlane2 aeroplane)
+    public void Permit(AeroPlane2 aeroplane) // AeroPlane2 aeroplane=new CargoPlane2
     {
         aeroplane.takingOff();
         aeroplane.fly();
